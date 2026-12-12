@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+matplotlib
+seaborn
+nltk
+textblob
+wordcloud
+tqdm
